@@ -5,6 +5,6 @@
 **nitinmittal23/nitinmittal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-- 💻 Co-Founder at Tomorrow
+- 💻 Building [Tomorrow](https://tmrw.finance) 
 - 📫 How to reach me: [Email me](mailto:nitinmittal44066@gmail.com) or [Twitter DMs](https://twitter.com/_nitinmittal)!
 - 😄 Pronouns: he/him 🕺
